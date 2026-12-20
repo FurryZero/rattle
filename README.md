@@ -1,1 +1,1 @@
-Fuck you Anthropic
+# 这个仓库吵到我的眼睛了！！！！！
